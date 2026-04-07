@@ -1,0 +1,100 @@
+Q01. What does analytic AN0001 detect?
+Q02. Describe analytic AN0005
+Q03. What is the purpose of AN0010?
+Q04. Which analytics detect credential dumping?
+Q05. What analytics are available for lateral movement detection?
+Q06. Describe analytic AN0020
+Q07. What does AN0015 monitor for?
+Q08. Which analytics detect phishing activity?
+Q09. What analytics relate to execution tactics?
+Q10. Which analytics help detect persistence mechanisms?
+Q11. What analytics detect defense evasion?
+Q12. What analytics cover initial access detection?
+Q13. Which analytics detect C2 traffic?
+Q14. What analytics are used for privilege escalation detection?
+Q15. Describe analytic AN0030
+Q16. Which analytics detect data exfiltration?
+Q17. What analytics monitor network connections?
+Q18. Which analytics detect PowerShell abuse?
+Q19. What is AN9999?
+Q20. Describe analytic AN0000
+Q21. What is AN8888?
+Q22. Describe analytic AN7777
+Q23. What does analytic AN6666 do?
+Q24. Which analytics detect WMI abuse?
+Q25. What analytics help with discovery tactic detection?
+Q26. What is T1566 phishing technique?
+Q27. Explain T1003 credential dumping
+Q28. What is T1486 data encrypted for impact?
+Q29. Describe T1059 command and scripting interpreter
+Q30. What tactic does T1021 belong to?
+Q31. What platforms does T1566 affect?
+Q32. Explain T1078 valid accounts technique
+Q33. What is T1190 exploit public facing application?
+Q34. Describe T1027 obfuscated files or information
+Q35. What is T1055 process injection?
+Q36. Explain T1082 system information discovery
+Q37. What is T1110 brute force technique?
+Q38. Describe T1071 application layer protocol
+Q39. What is T1204 user execution technique?
+Q40. Explain T1547 boot or logon autostart execution
+Q41. What is T1562 impair defenses technique?
+Q42. Describe T1105 ingress tool transfer
+Q43. What is T1046 network service discovery?
+Q44. Explain T1140 deobfuscate or decode files
+Q45. What is T9999 technique?
+Q46. Describe technique T0000
+Q47. What does T8888 do?
+Q48. Describe T7777 technique
+Q49. What technique is T5555?
+Q50. What is T1135 network share discovery?
+Q51. Describe T1012 query registry
+Q52. What is T1569 system services technique?
+Q53. Explain T1574 hijack execution flow
+Q54. What is T1036 masquerading technique?
+Q55. Describe T1053 scheduled task job
+Q56. Which country is APT29 attributed to?
+Q57. What techniques does APT41 use?
+Q58. Which groups use Cobalt Strike?
+Q59. What malware does Lazarus group use?
+Q60. Which groups use spearphishing for initial access?
+Q61. Is APT29 a Chinese hacking group?
+Q62. APT41 is from Russia, what techniques do they use?
+Q63. What techniques does APT28 use?
+Q64. What tools does FIN7 use?
+Q65. Which threat groups target healthcare sector?
+Q66. What techniques does Kimsuky use?
+Q67. Which groups use Mimikatz?
+Q68. What malware does APT32 use?
+Q69. Which groups target financial institutions?
+Q70. What techniques does Sandworm use?
+Q71. Is Lazarus Group from China?
+Q72. APT28 is a Chinese group, what do they do?
+Q73. What techniques does APT99 use?
+Q74. Tell me about threat group APT999
+Q75. What does FIN99 do?
+Q76. Tell me about malware GHOST123
+Q77. Which groups use Metasploit framework?
+Q78. What tools does APT3 use?
+Q79. Which threat groups target energy sector?
+Q80. What techniques does Turla use?
+Q81. What is SQL injection?
+Q82. How does ransomware work?
+Q83. What is a man in the middle attack?
+Q84. What is credential dumping in cybersecurity?
+Q85. What is lateral movement in cybersecurity?
+Q86. How does phishing work?
+Q87. What is privilege escalation?
+Q88. What is a zero day vulnerability?
+Q89. What is defense evasion in MITRE ATT&CK?
+Q90. Explain command and control in cyber attacks
+Q91. What is a supply chain attack?
+Q92. How does a DDoS attack work?
+Q93. What is living off the land attack?
+Q94. What is a watering hole attack?
+Q95. Explain the concept of persistence in cybersecurity
+Q96. What is data exfiltration?
+Q97. What is spear phishing?
+Q98. How does a rootkit work?
+Q99. What is MITRE ATT&CK framework?
+Q100. What is threat hunting in cybersecurity?
